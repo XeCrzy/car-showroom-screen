@@ -1,0 +1,101 @@
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+/Debug/
+
+# Project build artifacts
+/build/
+/cmake-build-*/
+CMakeCache.txt
+cmake_install.cmake
+
+# Runtime/log/temp files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+err.txt
+
+# Local binary outputs
+liblvgl.so
+lvgl_car
+
+# Editor and IDE caches
+.idea/
+.vscode/
+.settings/
+*.user
+*.suo
+*.ncb
+*.opendb
+*.sdf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep repository source-focused (exclude heavy/non-essential assets)
+/ui/assets/images/cars/car.c
+/lvgl/demos/
+/lvgl/examples/
+/lvgl/docs/
+/lvgl/tests/
+/lvgl/scripts/
+/lvgl/env_support/
+/lvgl/.github/
+/lv_drivers/.github/
+/lv_drivers/docs/
+/Dynllsp7aGJe/
+/.project
+/.cproject
